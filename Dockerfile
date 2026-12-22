@@ -1,6 +1,6 @@
 FROM alpine:3.23.4
 
-ARG TEX_FMT_VERSION=v0.5.7
+ARG TEX_FMT_VERSION=v0.6.0
 
 RUN apk add --no-cache curl tar bash
 
